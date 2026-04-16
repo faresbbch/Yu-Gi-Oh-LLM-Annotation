@@ -32,7 +32,7 @@ Notice that this dataset does not include all all possible card interactions, si
 - **`automated_annotator.ipynb`** — Notebook used in the annotation workflow.
 - **`prompt.txt`** — Prompting framework used to instruct the local LLM during annotation. It defines Yu-Gi-Oh! mechanics, relation types, validation rules, and output format.
 - **`codebook.txt`** — Codebook describing the dataset structure and the meaning of each interaction variable.
-
+- **`/Data`** — Contains a codebook and a *CSV* file corresponding to a [dataset of all existing Yu-Gi-Oh! cards](https://www.kaggle.com/datasets/faresbbch/all-yu-gi-oh-cards/data).
 ---
 
 ### Metadata
